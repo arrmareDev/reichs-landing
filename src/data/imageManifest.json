@@ -1,0 +1,132 @@
+{
+ "p_ads": {
+  "widths": [
+   600,
+   1000
+  ],
+  "ratio": [
+   1000,
+   1000
+  ]
+ },
+ "p_cards": {
+  "widths": [
+   600,
+   1000
+  ],
+  "ratio": [
+   1000,
+   1000
+  ]
+ },
+ "p_catalog": {
+  "widths": [
+   600,
+   900
+  ],
+  "ratio": [
+   900,
+   1125
+  ]
+ },
+ "p_flyers": {
+  "widths": [
+   600,
+   900
+  ],
+  "ratio": [
+   900,
+   1200
+  ]
+ },
+ "p_magazines": {
+  "widths": [
+   800,
+   1400
+  ],
+  "ratio": [
+   1400,
+   875
+  ]
+ },
+ "p_packaging": {
+  "widths": [
+   600,
+   1000
+  ],
+  "ratio": [
+   1000,
+   750
+  ]
+ },
+ "p_stationery": {
+  "widths": [
+   800,
+   1400
+  ],
+  "ratio": [
+   1400,
+   950
+  ]
+ },
+ "svc_ads": {
+  "widths": [
+   480,
+   800
+  ],
+  "ratio": [
+   800,
+   1000
+  ]
+ },
+ "svc_branding": {
+  "widths": [
+   480,
+   800
+  ],
+  "ratio": [
+   800,
+   1000
+  ]
+ },
+ "svc_editorial": {
+  "widths": [
+   480,
+   800
+  ],
+  "ratio": [
+   800,
+   1000
+  ]
+ },
+ "svc_large": {
+  "widths": [
+   480,
+   800
+  ],
+  "ratio": [
+   800,
+   1000
+  ]
+ },
+ "svc_packaging": {
+  "widths": [
+   480,
+   800
+  ],
+  "ratio": [
+   800,
+   1000
+  ]
+ },
+ "svc_stationery": {
+  "widths": [
+   480,
+   800
+  ],
+  "ratio": [
+   800,
+   1000
+  ]
+ }
+}

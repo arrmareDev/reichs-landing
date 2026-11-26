@@ -1,0 +1,51 @@
+// PROPUESTA INICIAL EDITABLE: ajusta nombres, descripciones e ítems a los servicios reales.
+export const services = [
+  {
+    id: 'publicidad',
+    image: 'svc_ads',
+    name: 'Impresión publicitaria',
+    description: 'Piezas para comunicar promociones, eventos y lanzamientos con claridad y buen acabado.',
+    items: ['Flyers', 'Volantes', 'Afiches', 'Dípticos y trípticos'],
+    alt: 'Flyers y afiches impresos en tonos azul noche, marfil y dorado',
+  },
+  {
+    id: 'papeleria',
+    image: 'svc_stationery',
+    name: 'Papelería corporativa',
+    description: 'Una imagen coherente en cada documento que entrega tu empresa.',
+    items: ['Tarjetas de presentación', 'Hojas membretadas', 'Sobres', 'Carpetas corporativas'],
+    alt: 'Hoja membretada, sobres y tarjetas de presentación sobre una superficie color arena',
+  },
+  {
+    id: 'editorial',
+    image: 'svc_editorial',
+    name: 'Impresión editorial',
+    description: 'Publicaciones con encuadernación y papel pensados para ser leídas y conservadas.',
+    items: ['Revistas', 'Catálogos', 'Libros', 'Folletos'],
+    alt: 'Revistas, catálogos y libros impresos sobre una superficie gris cálido',
+  },
+  {
+    id: 'branding',
+    image: 'svc_branding',
+    name: 'Branding y diseño gráfico',
+    description: 'Identidad visual y piezas gráficas que dan personalidad a tu marca.',
+    items: ['Identidad visual', 'Diseño publicitario', 'Diseño de piezas gráficas', 'Material corporativo'],
+    alt: 'Manual de marca con muestras de color y tarjetas de presentación',
+  },
+  {
+    id: 'packaging',
+    image: 'svc_packaging',
+    name: 'Packaging y etiquetas',
+    description: 'Empaques y etiquetas que hacen memorable la experiencia de tu producto.',
+    items: ['Etiquetas', 'Empaques', 'Cajas personalizadas', 'Material para productos'],
+    alt: 'Cajas personalizadas, etiquetas y stickers con el logotipo de la marca',
+  },
+  {
+    id: 'gran-formato',
+    image: 'svc_large',
+    name: 'Gran formato',
+    description: 'Presencia visual a gran escala para ferias, tiendas y puntos de venta.',
+    items: ['Banners', 'Lonas', 'Paneles publicitarios', 'Material de exhibición'],
+    alt: 'Dos banners roll-up de gran formato en azul noche y marfil',
+  },
+]

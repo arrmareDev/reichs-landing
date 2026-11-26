@@ -1,0 +1,28 @@
+:root {
+  /* Paleta de marca */
+  --navy: #111e38;
+  --navy-2: #172746;
+  --navy-3: #22345c;
+  --gold: #d5a66f;
+  --gold-deep: #8a6228; /* dorado accesible para texto sobre fondos claros (contraste ≥ 4.5) */
+  --ivory: #f5f2ec;
+  --ivory-2: #ece7dc;
+  --white: #ffffff;
+  --graphite: #252525;
+  --gray: #777777;
+  --gray-text: #5c5c5c; /* texto secundario sobre claro (contraste AA) */
+
+  --line-light: rgba(17, 30, 56, 0.16);
+  --line-dark: rgba(245, 242, 236, 0.16);
+
+  /* Tipografía */
+  --font-serif: 'Cormorant Garamond', 'Times New Roman', Georgia, serif;
+  --font-sans: 'Manrope Variable', 'Manrope', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  /* Espaciado y layout */
+  --gutter: clamp(1.25rem, 4.5vw, 3rem);
+  --maxw: 80rem;
+  --section-y: clamp(4.5rem, 9vw, 8.5rem);
+  --header-h: 4.5rem;
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+}
